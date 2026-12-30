@@ -20,9 +20,7 @@ I build applied ML systems and sellable software tools — from levee failure de
 ## Current work
 
 - **UpLevel Ops, AI Intern** (Oct 2025 – Present). Legal-ops and marketing tooling — bounce → enrich → Pipedrive contact refresh ([pipedrive-sync](https://github.com/14hydra/pipedrive-sync)), redlining / legal-ops agents ([LegalOpsAgentMain](https://github.com/14hydra/LegalOpsAgentMain)), and Slack / CRM integrations.
-- **Relay Twelve.** A portfolio of niche workflow products (AssetFlow, VendorAccess, PulseFill, ScopeStamp, and more) plus supporting systems: **Surveyor** (local prospect research & review), **Foundry** (rights-cleared cold-email evidence audit — NO-GO for training), and **Relay Core** (campaign prep brief).  
-  [RelayTwelve](https://github.com/14hydra/RelayTwelve)
-- **Client-facing demos.** Example sites for selling websites, including Pitchcraft Roofing (brand-first marketing site + owner portal for leads and jobs).
+- **Independent product & GTM work.** Hands-on experience shipping niche B2B workflow apps (Vite / React), building local prospect-research and human-review pipelines, auditing datasets for outbound ML readiness, and putting together sales-ready website demos with lead capture and owner-facing job tracking.
 
 ## Also building
 
