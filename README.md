@@ -25,8 +25,6 @@ I build applied ML systems and sellable software tools — from levee failure de
 ## Also building
 
 - **School Dashboard** — MVLA Canvas + Google Classroom assignments with Gemini-assisted drafts you review before submitting. [Repo](https://github.com/14hydra/school-dashboard)
-- **Freight AI** — freight ops dashboard (Next.js + Supabase). [Repo](https://github.com/14hydra/freight_ai)
-- **Roblox games** — diving/fishing, dig-to-core, orbital strike, knife-spin + brainrot economy loops (Rojo / Luau).
 - **Hardware & robotics** — cone grabber CAD/assembly design; UC Berkeley ROAR autonomous racing certificate (2025); Botball Programming Award; FLL Challenge team leader.
 
 ## Selected awards
