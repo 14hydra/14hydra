@@ -1,26 +1,28 @@
 # Sarp Akalin
 
-I build applied ML systems and sellable software tools — from levee failure detection and EV demand-response research to niche workflow products for local businesses. I'm an AI Intern at [UpLevel Ops](https://www.uplevelops.com/), and a student at Los Altos High School (Class of 2028).
+I work on applied machine learning for infrastructure and energy systems — levee failure detection, decentralized EV battery remaining-useful-life prediction, and street-aware emergency-response modeling. I'm an independent student researcher (including work with Koç University), an AI Intern at [UpLevel Ops](https://www.uplevelops.com/), and a student at Los Altos High School (Class of 2028).
 
-[LinkedIn](https://www.linkedin.com/in/sarp-akalin) · [GitHub](https://github.com/14hydra) · [Email](mailto:sarpakalin14@gmail.com)
+[Resume](./resume/Sarp_Akalin_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/sarp-akalin) · [GitHub](https://github.com/14hydra) · [Email](mailto:sarpakalin14@gmail.com)
 
 ## Research
 
+- **Fed-RUL: Decentralized Machine Learning for EV Battery Remaining Useful Life Prediction**  
+  Sarp Akalin, Ozan Sina Bankaoğlu, Öznur Özkasap. *ACM CoNEXT ’26* (poster). Independent student researcher, Koç University. Federated learning with DAG-based sharding for privacy-preserving EV battery RUL prediction at the edge.  
+  [ACM](https://dl.acm.org/doi/10.1145/3844665.3859469) · [DOI](https://doi.org/10.1145/3844665.3859469) · [Resume](./resume/Sarp_Akalin_Resume.pdf)
+- **Monitoring Sand Boils to Prevent Levee Failures Using Machine Learning**  
+  Sarp Akalin. *National High School Journal of Science*, 2026. Independent researcher, 2025. U-Net semantic segmentation on synthetic + real levee imagery (Dice ≥ 0.65 on real test images). Certificate of Recognition from the City of Mountain View; SV Sustainability Challenge 2nd place; SCVSEFA award.  
+  [NHSJS](https://nhsjs.com/2026/monitoring-sand-boils-to-prevent-levee-failures-using-machine-learning/) · [PDF](https://nhsjs.com/wp-content/uploads/2026/10/Monitoring-Sand-Boils-to-Prevent-Levee-Failures-using-Machine-Learning.pdf) · [Code](https://github.com/14hydra/SandBoils) · [Resume](./resume/Sarp_Akalin_Resume.pdf)
 - **Optimizing Fire Station Placement using a Decision Tree Travel Time Model**  
   Ricky Zhao, Sarp Akalin. LAHS / CSEF–ISEF track, 2026. Street-characteristic travel-time models (LightGBM) for London Fire Brigade station placement, scored on held-out 2025 LFB calls.  
   [Code](https://github.com/14hydra/FireStationPlacement)
-- **Distributed Systems / Decentralized Machine Learning for EV Battery Life Prediction**  
-  Independent student researcher, Koç University. Published: *ACM / CoNEXT ’26*. Supporting work includes Shard-FL — geographic sharding, DAG-based federated learning, and demand-response pricing for EV charging networks.
 - **Physics-informed estimation of turbofan jet engine remaining useful life**  
   Coding Lead, ASDRP, 2026. NASA C-MAPSS RUL prediction — feature engineering, baselines, PyTorch models, and MLflow experiment tracking.
-- **Monitoring Sand Boils to Prevent Levee Failures using ML**  
-  Independent researcher, 2025. U-Net semantic segmentation on synthetic + real levee imagery (Dice ≥ 0.65 on real test images). Certificate of Recognition from the City of Mountain View; SV Sustainability Challenge 2nd place; SCVSEFA award. Published: *National High School Journal of Science*.  
-  [Code](https://github.com/14hydra/SandBoils)
 
 ## Current work
 
-- **UpLevel Ops, AI Intern** (Oct 2025 – Present). Legal-ops and marketing tooling — bounce → enrich → Pipedrive contact refresh ([pipedrive-sync](https://github.com/14hydra/pipedrive-sync)), redlining / legal-ops agents ([LegalOpsAgentMain](https://github.com/14hydra/LegalOpsAgentMain)), and Slack / CRM integrations.
-- **Independent product & GTM work.** Hands-on experience shipping niche B2B workflow apps (Vite / React), building local prospect-research and human-review pipelines, auditing datasets for outbound ML readiness, and putting together sales-ready website demos with lead capture and owner-facing job tracking.
+- **UpLevel Ops, AI Intern** (Oct 2025 – Present). Building AI tooling for legal operations and CRM workflows, including contact enrichment pipelines and document-review agents.  
+  [pipedrive-sync](https://github.com/14hydra/pipedrive-sync) · [LegalOpsAgentMain](https://github.com/14hydra/LegalOpsAgentMain)
+- **Applied systems engineering.** Experience designing end-to-end ML and software pipelines: local research/review loops, dataset audits for training readiness, and full-stack prototypes that connect user-facing capture to operational dashboards.
 
 ## Also building
 
@@ -39,6 +41,6 @@ I build applied ML systems and sellable software tools — from levee failure de
 
 - **Academics:** Los Altos High School — 9–10 GPA 3.89 / weighted 4.53; SAT 1550. Coursework includes Multivariable Calculus (Foothill), AP Calculus BC, AP Physics, AP CS, Advanced Data Structures, Embedded Systems & Networking.
 - **Community:** SchoolHouse SAT tutor and peer tutor at LAHS; Mountain View Youth Advisory Committee (2023 – Present).
-- **Beyond code:** Musical theatre (lead roles & tech crew); LAMV AC swimming; LAHS JV swim (Athletics Award 2024–25).
+- **Beyond research:** Musical theatre (lead roles & tech crew); LAMV AC swimming; LAHS JV swim (Athletics Award 2024–25).
 
-**Tools I use most:** Python, PyTorch, TypeScript / React, Node, Expo, Vite, SQLite / Postgres, CAD (STEP / assembly design).
+**Tools I use most:** Python, PyTorch, LightGBM, scikit-learn, MLflow, TypeScript / React, Node, SQLite / Postgres, CAD (STEP / assembly design).
