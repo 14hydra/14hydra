@@ -29,7 +29,7 @@ I build applied ML systems and sellable software tools — from levee failure de
 
 ## Selected awards
 
-- AMC 12 Distinction / Honor Roll (top 5% nationally); AIME qualifier (Nov 2026)
+- AMC 12 Distinction / Honor Roll (top 5% nationally); AIME qualifier (Nov 2025, Nov 2026)
 - LASSO Invitational Science Olympiad — Physics / Circuit Lab, 4th of 177 (Oct 2026)
 - College Board School Recognition Award; AP Scholar (AP CS: 5, AP Calculus BC: 5)
 - Stanford Quantum High School certification (2025); OSHA-10, CAD, NC3 Intro to Mechatronics
