@@ -24,7 +24,6 @@ I build applied ML systems and sellable software tools — from levee failure de
 
 ## Also building
 
-- **Stoke** — teen food-scoring fitness app (Expo / React Native). [Repo](https://github.com/14hydra/stoke)
 - **School Dashboard** — MVLA Canvas + Google Classroom assignments with Gemini-assisted drafts you review before submitting. [Repo](https://github.com/14hydra/school-dashboard)
 - **Freight AI** — freight ops dashboard (Next.js + Supabase). [Repo](https://github.com/14hydra/freight_ai)
 - **Roblox games** — diving/fishing, dig-to-core, orbital strike, knife-spin + brainrot economy loops (Rojo / Luau).
